@@ -20,3 +20,5 @@ app.get("/", (req, res) => {
 
 // Exportar la aplicación
 module.exports = app;
+const pacienteRoutes = require("./routes/PacienteRoutes");
+app.use("/api/pacientes", pacienteRoutes);

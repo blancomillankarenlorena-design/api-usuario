@@ -1,6 +1,4 @@
-
-const connection = require("../../config/database");
-
+const connection = require("../config/database");
 // Modelo encargado de las operaciones de usuarios
 const Usuario = {
 

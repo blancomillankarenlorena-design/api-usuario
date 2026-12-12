@@ -1,8 +1,7 @@
-
-const Usuario = require("../models/models/usuario");
+const Usuario = require("../models/Usuario");
 const bcrypt = require("bcrypt");
 
-// Servicio encargado de la lógica del registro de usuarios
+// Servicio encargado de la lógica de registro e inicio de sesión
 const UsuarioService = {
 
     registrar: (nombre, correo, password) => {
@@ -43,9 +42,7 @@ const UsuarioService = {
                 });
             });
         });
-    }
-
-};
+    },
 
     // Iniciar sesión de un usuario
     iniciarSesion: (correo, password) => {
@@ -85,6 +82,8 @@ const UsuarioService = {
             });
         });
     }
+
+};
 
 // Exportar el servicio
 module.exports = UsuarioService;

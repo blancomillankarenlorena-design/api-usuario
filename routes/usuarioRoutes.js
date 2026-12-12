@@ -3,7 +3,7 @@ const express = require("express");
 const router = express.Router();
 
 // Importar el controlador y los middlewares
-const UsuarioController = require("../controllers/usuarioController");
+const UsuarioController = require("../controllers/UsuarioController");
 const validarUsuario = require("../middlewares/validarUsuario");
 const validarLogin = require("../middlewares/validarLogin");
 
