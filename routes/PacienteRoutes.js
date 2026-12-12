@@ -3,14 +3,13 @@ const router = express.Router();
 
 const PacienteController = require("../controllers/PacienteController");
 const validarPaciente = require("../middlewares/validarPaciente");
+const validarPacienteParcial = require("../middlewares/validarPacienteParcial");
 
-// GET /api/pacientes
 router.get("/", PacienteController.listar);
-
-// GET /api/pacientes/:id
 router.get("/:id", PacienteController.obtenerPorId);
-
-// POST /api/pacientes
 router.post("/", validarPaciente, PacienteController.crear);
+router.put("/:id", validarPaciente, PacienteController.actualizar);
+router.patch("/:id", validarPacienteParcial, PacienteController.actualizarParcial);
+router.delete("/:id", PacienteController.eliminar);
 
 module.exports = router;
